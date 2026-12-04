@@ -227,6 +227,26 @@ POST https://&lt;env&gt;/api/goodsdeclaration/document/v2/declaration-id/<strong
             </tbody>
         </table>
 
+        <h2 id="begrensninger-og-feil">Upload restrictions and errors</h2>
+        <p>
+            Documents cannot be submitted for a completed declaration that has been finalized. 
+            The API returns HTTP 400, and the error message contains
+            <code>"Dokumenter kan ikke sendes på ferdig ekspedert deklarasjon"</code>.
+        </p>
+        <p>
+            A document is considered a duplicate when a previously uploaded document has the same
+            declaration ID, filename and file content. For a duplicate,
+            the API returns HTTP 400, and the error message contains
+            <code>"Dokumentet ser ut til å være en duplikat"</code>.
+        </p>
+
+        <h2 id="testing">Testing in playground</h2>
+        <p>
+            A known issue when testing is using a declaration ID that does not exist in
+            playground (the testing environment). If the declaration does not exist in the playground environment, the document API returns HTTP 400 with an error message
+            containing <code>"feilet med statuskode 404"</code>.
+        </p>
+
         <h1 id="EksempelPostman">Postman Example</h1>
 
         <h2 id="pmBody">Body</h2>
