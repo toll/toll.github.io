@@ -228,7 +228,7 @@ POST https://&lt;env&gt;/api/goodsdeclaration/document/v2/declaration-id/<strong
 
         <h2 id="begrensninger-og-feil">Begrensninger og feil ved opplasting</h2>
         <p>
-            Dokumenter kan ikke sendes inn på en ferdigstilt deklarasjon som er kvittert ut. Deklarasjonen regnes som
+            Dokumenter kan ikke sendes inn til en deklarasjon etter at behandlingen av deklarasjonen er avsluttet.
             API-et returnerer HTTP 400, og feilmeldingen inneholder teksten
             <code>"Dokumenter kan ikke sendes på ferdig ekspedert deklarasjon"</code>.
         </p>
@@ -242,7 +242,7 @@ POST https://&lt;env&gt;/api/goodsdeclaration/document/v2/declaration-id/<strong
         <h2 id="testing">Testing i playground</h2>
         <p>
             Et kjent problem ved testing er å bruke en deklarasjons-ID som ikke finnes i
-            playground (testmiljøet). Hvis deklarasjonen ikke finnes i playground miljøet, returnerer API-et HTTP 400 med feilmelding.
+            playground (testmiljøet). Hvis deklarasjonen ikke finnes i playground-miljøet, returnerer API-et HTTP 400 med feilmelding.
             <code>"feilet med statuskode 404"</code>.
         </p>
 

@@ -229,7 +229,7 @@ POST https://&lt;env&gt;/api/goodsdeclaration/document/v2/declaration-id/<strong
 
         <h2 id="begrensninger-og-feil">Upload restrictions and errors</h2>
         <p>
-            Documents cannot be submitted for a completed declaration that has been finalized. 
+            Documents cannot be submitted for a declaration once its processing is complete. 
             The API returns HTTP 400, and the error message contains
             <code>"Dokumenter kan ikke sendes på ferdig ekspedert deklarasjon"</code>.
         </p>
