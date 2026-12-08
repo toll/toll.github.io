@@ -226,6 +226,26 @@ POST https://&lt;env&gt;/api/goodsdeclaration/document/v2/declaration-id/<strong
             </tbody>
         </table>
 
+        <h2 id="begrensninger-og-feil">Begrensninger og feil ved opplasting</h2>
+        <p>
+            Dokumenter kan ikke sendes inn til en deklarasjon etter at behandlingen av deklarasjonen er avsluttet.
+            API-et returnerer HTTP 400, og feilmeldingen inneholder teksten
+            <code>"Dokumenter kan ikke sendes på ferdig ekspedert deklarasjon"</code>.
+        </p>
+        <p>
+            Et dokument regnes som et duplikat når et allerede opplastet dokument har samme
+            deklarasjons-ID, filnavn og filinnhold. Ved duplikat
+            returnerer API-et HTTP 400, og feilmeldingen inneholder teksten
+            <code>"Dokumentet ser ut til å være en duplikat"</code>.
+        </p>
+
+        <h2 id="testing">Testing i playground</h2>
+        <p>
+            Et kjent problem ved testing er å bruke en deklarasjons-ID som ikke finnes i
+            playground (testmiljøet). Hvis deklarasjonen ikke finnes i playground-miljøet, returnerer API-et HTTP 400 med feilmelding.
+            <code>"feilet med statuskode 404"</code>.
+        </p>
+
         <h1 id="EksempelPostman">Eksempel i Postman</h1>
 
         <h2 id="pmBody">Body</h2>
