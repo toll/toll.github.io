@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Kodeverk – siden er flyttet</title>
+</head>
+<body>
+<p>Siden er flyttet. Hvis du ikke blir sendt videre automatisk, kan du åpne
+    <a id="new-location" href="../kodeverk/mo-kodeverk.html">den nye plasseringen</a>.</p>
+<script>
+    const target = new URL('../kodeverk/mo-kodeverk.html', window.location.href);
+    const fragment = window.location.hash.slice(1).toLowerCase();
+    if (fragment) target.hash = fragment;
+
+    document.getElementById('new-location').href = target.href;
+    window.location.replace(target.href);
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Melde og opplysning – siden er flyttet</title>
+</head>
+<body>
+<p>Siden er flyttet. Hvis du ikke blir sendt videre automatisk, kan du åpne
+    <a id="new-location" href="innforsel/melde-og-opplysning.html">den nye plasseringen</a>.</p>
+<script>
+    const target = new URL('innforsel/melde-og-opplysning.html', window.location.href);
+    if (window.location.hash) target.hash = window.location.hash;
+
+    document.getElementById('new-location').href = target.href;
+    window.location.replace(target.href);
+</script>
+</body>
+</html>
