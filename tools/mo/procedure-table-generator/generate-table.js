@@ -57,6 +57,9 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
+// Generated procedure tables are embedded in pages under api/mo/innforsel.
+const KODEVERK_RELATIVE_PATH = '../../kodeverk';
+
 const fieldDefs = JSON.parse(
   fs.readFileSync(path.join(__dirname, 'data', 'field-definitions.json'), 'utf8'),
 );
@@ -119,7 +122,7 @@ function kodeverkLinks(links, locale) {
   return links
     .map((l) => {
       const text = l.localeText?.[locale.code] || l.defaultText;
-      const href = `mo-kodeverk${locale.hrefSuffix}.html#${l.anchor}`;
+      const href = `${KODEVERK_RELATIVE_PATH}/mo-kodeverk${locale.hrefSuffix}.html#${l.anchor}`;
       return `<a href="${href}">${text}</a>`;
     })
     .join(', ');
