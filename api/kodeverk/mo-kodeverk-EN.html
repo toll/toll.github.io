@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="no">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Kodeverk i API for melde og opplysning</title>
-    <meta name="description" content="Kodeverk i Tolletatens API for Melde og opplysning">
-    <meta name="author" content="Tolletaten">
+    <title>Code lists in the API for notification and information</title>
+    <meta name="description" content="Code lists in the Norwegian Customs API for Notification and Information">
+    <meta name="author" content="Norwegian Customs">
     <link rel="stylesheet" href="../../style/api.css">
     <link rel="icon" href="../../media/toll-logo/favicon.ico"/>
     <meta name="viewport" content="width=device-width,initial-scale=1"/>
@@ -19,13 +19,13 @@
 
 <header>
     <a href="../../index.html">
-        <img src="../../media/toll-logo/logo-toll.svg" alt="Tolletaten" class="logo"/>
+        <img src="../../media/toll-logo/logo-toll.svg" alt="Norwegian Customs" class="logo"/>
     </a>
 
-    <a href="mo-kodeverk-EN.html" class="nav-language-button" role="navigation">
+    <a href="mo-kodeverk.html" class="nav-language-button" role="navigation">
         <div class="lang_nav">
-            <span>NO</span>
-            <img class="flag-rounded" src="../../media/flag/NO-flag.svg" alt="Bytt språk">
+            <span>EN</span>
+            <img class="flag-rounded" src="../../media/flag/EN-flag.svg" alt="Change language">
         </div>
     </a>
 </header>
@@ -35,35 +35,41 @@
         <div class="">
             <nav aria-label="breadcrumb">
                 <ol class="breadcrumb">
-                    <li class="breadcrumb-item"><a href="../../index.html">Hjem</a></li>
-                    <li class="breadcrumb-item active" aria-current="page">Kodeverk i API for melde og opplysning</li>
+                    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Code lists in the API for notification and
+                        information
+                    </li>
                 </ol>
             </nav>
 
             <div class="about-section-text">
                 <div>
-                    <h2 id="kodeverk">Kodeverk</h2>
+                    <h2 id="kodeverk">Code sets</h2>
 
                     <p>
-                        Under følger en samlet oversikt over de ulike kodeverkene meldingsinnholdet
-                        i API-et valideres mot. Det er to sett av kodeverk som benyttes, det ene settet
-                        er EUs kodeverk og det andre settet er nasjonale kodeverk som har vært
-                        nødvendig å etablere for å understøtte Tolletatens forretningsprosesser.
-                        Ettersom de nasjonale kodeverkene ikke er kjent for næringslivet i andre
-                        sammenhenger, er det for disse lagt til en beskrivelse av hvordan kodene skal
-                        brukes. I skjemaene på <a
-                            href="mo-innforsel/movement-air-api.html">movement-air-api</a> og
-                        <a href="movement-road-api-v2.html">movement-road-api-v2</a>
-                        vil det være angitt hvilke kodeverk datafeltene blir validert mot.
+                        Below is a comprehensive overview of the various
+                        code sets that the notification content in the
+                        API is validated against. There are two code
+                        sets used, one is the EU code set, and the other
+                        is the national code set that have been
+                        established to support Norwegian Customs
+                        business processes. Since the national code sets
+                        are not known to the business community in other
+                        contexts, we have added a description of how the
+                        codes should be used. In the forms
+                        at <a href="../mo/mo-innforsel/movement-air-api.html">movement-air-api</a>
+                        og
+                        <a href="../mo/movement-road-api-v2.html">movement-road-api-v2</a>
+                        it will be specified which code sets the data fields are validated against.
                     </p>
                 </div>
             </div>
 
             <div class="content-box">
-                <h2>Innhold</h2>
+                <h2>Content</h2>
                 <nav>
                     <ul class="spaced-list">
-                        <li><a href="#eu-kodeverk">EU kodeverk</a>
+                        <li><a href="#eu-kodeverk">EU code sets</a>
                             <ul>
                                 <li><a href="#cl017">CL017 Package type</a></li>
                                 <li><a href="#cl018">CL018 Mode of transport at the border</a></li>
@@ -85,17 +91,17 @@
                                 <li><a href="#cl756">CL756 Additional fiscal references role</a></li>
                             </ul>
                         </li>
-                        <li><a href="#ovrige-internasjonale">Øvrige internasjonale kodeverk</a>
+                        <li><a href="#ovrige-internasjonale">Other international code sets</a>
                             <ul>
-                                <li><a href="#landkoder">Landkoder</a></li>
+                                <li><a href="#landkoder">Country codes</a></li>
                             </ul>
                         </li>
-                        <li><a href="#nasjonale-kodeverk">Nasjonale kodeverk</a>
+                        <li><a href="#nasjonale-kodeverk">National code sets</a>
                             <ul>
                                 <li><a href="#importprocedure">Import Procedure</a></li>
                                 <li><a href="#outgoingprocedure">Outgoing Procedure</a></li>
                                 <li><a href="#additionalpreviousdocumenttype">Additional Previous Document Type</a></li>
-                                <li><a href="#tb_eksporttype">TB_EKSPORTTYPE</a></li>
+                                <li><a href="#tb_eksporttype">TB_EXPORTTYPE</a></li>
                                 <li><a href="#incompletedocumentationreason">IncompleteDocumentationReason</a></li>
                                 <li><a href="#tb_location_of_border_crossing_permit">LocationOfBorderCrossingPermit</a></li>
                             </ul>
@@ -105,15 +111,15 @@
             </div>
 
             <div class="table-responsive-container">
-                <h3 id="eu-kodeverk">EU-kodeverk</h3>
+                <h3 id="eu-kodeverk">EU code sets</h3>
 
                 <h4 id="cl017">CL017 Package type</h4>
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -2054,9 +2060,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -2102,9 +2108,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -2137,9 +2143,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -2183,17 +2189,18 @@
 
                 <h4 id="cl141">CL141 Customs office reference number</h4>
                 <p>
-                    Det komplette kodesettet kan hentes på EU-kommisjonens sider:
+                    The complete set of codes can be retrieved from the EU
+                    commision website:
                     <a href="https://ec.europa.eu/taxation_customs/dds2/rd/rd_download_home.jsp?Lang=en"
                        target="_blank">Download
                         Reference Data (europa.eu)</a>.
-                    Her legger vi bare ut listen over norske grensetollsteder.
+                    This is a list of Norwegian customs offices only.
                 </p>
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">Tollsted</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">Customs office</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -2210,7 +2217,7 @@
                             NO321003
                         </td>
                         <td>
-                            Tromsø lufthavn
+                            Tromsø airport
                         </td>
                     </tr>
                     <tr>
@@ -2306,7 +2313,7 @@
                             NO332004
                         </td>
                         <td>
-                            Bodø lufthavn
+                            Bodø airport
                         </td>
                     </tr>
                     <tr>
@@ -2330,7 +2337,7 @@
                             NO334002
                         </td>
                         <td>
-                            Røros lufthavn
+                            Røros airport
                         </td>
                     </tr>
                     <tr>
@@ -2362,7 +2369,7 @@
                             NO341002
                         </td>
                         <td>
-                            Ålesund lufthavn Vigra
+                            Ålesund airport Vigra
                         </td>
                     </tr>
                     <tr>
@@ -2370,7 +2377,7 @@
                             NO341003
                         </td>
                         <td>
-                            Molde lufthavn Årø
+                            Molde airport Årø
                         </td>
                     </tr>
                     <tr>
@@ -2378,7 +2385,7 @@
                             NO341004
                         </td>
                         <td>
-                            Kristiansund lufthavn Kvernberget
+                            Kristiansund airport Kvernberget
                         </td>
                     </tr>
                     <tr>
@@ -2394,7 +2401,7 @@
                             NO343001
                         </td>
                         <td>
-                            Bergen lufthavn Flesland
+                            Bergen airport Flesland
                         </td>
                     </tr>
                     <tr>
@@ -2410,7 +2417,7 @@
                             NO344002
                         </td>
                         <td>
-                            Haugesund lufthavn
+                            Haugesund airport
                         </td>
                     </tr>
                     <tr>
@@ -2426,7 +2433,7 @@
                             NO345002
                         </td>
                         <td>
-                            Stavanger lufthavn Sola
+                            Stavanger airport Sola
                         </td>
                     </tr>
                     <tr>
@@ -2442,7 +2449,7 @@
                             NO351003
                         </td>
                         <td>
-                            Eggemoen flyplass
+                            Eggemoen airport
                         </td>
                     </tr>
                     <tr>
@@ -2458,7 +2465,7 @@
                             NO361002
                         </td>
                         <td>
-                            Kristiansand lufthavn Kjevik
+                            Kristiansand airport Kjevik
                         </td>
                     </tr>
                     <tr>
@@ -2474,7 +2481,7 @@
                             NO363001
                         </td>
                         <td>
-                            Torp Sandefjord lufthavn
+                            Torp Sandefjord airport
                         </td>
                     </tr>
                     <tr>
@@ -2596,9 +2603,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -2793,9 +2800,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -2826,9 +2833,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -2861,9 +2868,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -2884,9 +2891,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -2919,9 +2926,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -3328,7 +3335,8 @@
                             41
                         </td>
                         <td>
-                            Non-working refrigerated (reefer) container 30 feet
+                            Non-working refrigerated (reefer)
+                            container 30 feet
                         </td>
                         <td>
                             Kjølecontainer 30 fot - ute av drift
@@ -4299,9 +4307,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -4334,9 +4342,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -4362,9 +4370,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -4400,9 +4408,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -4448,9 +4456,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -6807,8 +6815,7 @@
                             <p>1601</p>
                         </td>
                         <td>
-                            <p>Tug, without tow - Vessel designed to tow objects but
-                                sailing alone.</p>
+                            <p>Tug, without tow - Vessel designed to tow objects but sailing alone.</p>
                         </td>
                         <td>
                             <p>Slepebåt, uten slep<br/>
@@ -8150,9 +8157,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -8238,9 +8245,9 @@
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">EU betegnelse</th>
-                        <th scope="col">Norsk betegnelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">EU designation</th>
+                        <th scope="col">Norwegian designation</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -8277,25 +8284,26 @@
                     </tbody>
                 </table>
 
-                <h3 id="ovrige-internasjonale">Øvrige internasjonale kodeverk</h3>
+                <h3 id="ovrige-internasjonale">Other international code sets</h3>
 
-                <h4 id="landkoder">Landkoder</h4>
-                <a href="https://www.iso.org/iso-3166-country-codes.html">ISO-3166</a> &ndash; vi benytter
-                Alpha-2-kodene
+                <h4 id="landkoder">Country codes</h4>
+                <a href="https://www.iso.org/iso-3166-country-codes.html">ISO-3166</a> &ndash; We use the
+                Alpha-2-codes
 
-                <h3 id="nasjonale-kodeverk">Nasjonale kodeverk</h3>
+                <h3 id="nasjonale-kodeverk">National code sets</h3>
 
                 <h4 id="importprocedure">Import Procedure</h4>
                 <p>
-                    Disse kodene skal brukes i melding om forsendelse for å angi hvilken tollprosedyre
-                    forsendelsen skal underlegges i forbindelse med innpassering til norsk tollområde.
+                    These codes should be used in the consignment notification to indicate which customs procedure
+                    the
+                    consignment should be subject to upon entry into the Norwegian customs territory.
                 </p>
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">Norsk betegnelse</th>
-                        <th scope="col">Beskrivelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">Norwegian designation</th>
+                        <th scope="col">Description</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -8303,97 +8311,101 @@
                         <td>IMMEDIATE_RELEASE_IMPORT</td>
                         <td>Overgang til fri disponering</td>
                         <td>
-                            Forsendelser hvor det på forhånd er
-                            innlevert en tolldeklarasjon som skal
-                            ekspederes i forbindelse med
-                            grensekryssingen. Dette inkluderer
-                            deklarasjon for overgang til fri
-                            disponering, foreløpig deklarasjon og
-                            midlertidig innførsel. Det inkluderer ikke
-                            forenklet deklarasjon for innlegg på
-                            tollager. Denne har en egen ImportProcedure.
+                            Consignments for which a customs declaration has been submitted in
+                            advance to be processed in connection with the border crossing.
+                            This includes declarations for immediate release import, provisional
+                            declaration, and temporary import. It does not include simplified
+                            declaration for placement in a customs warehouse,
+                            which has its own ImportProcedure.
                         </td>
                     </tr>
                     <tr>
                         <td>CUSTOMS_DECLARATION</td>
                         <td>Tolldeklarasjon</td>
-                        <td>Forsendelser hvor det på forhånd er
-                            innlevert en tolldeklarasjon som skal
-                            ekspederes i forbindelse med
-                            grensekryssingen. Dette inkluderer
-                            deklarasjon for overgang til fri
-                            disponering, innlegg på tollager, foreløpig
-                            deklarasjon og midlertidig innførsel. Koden
-                            er innført for at tollrepresentanten skal
-                            slippe å måtte velge mellom kodene
-                            "IMMEDIATE_RELEASE_IMPORT" og
-                            "WAREHOUSE_RELEASE".
+                        <td>
+                          Consignments where a customs declaration has
+                            been submitted in advance and is to be
+                            processed in connection with the border
+                            crossing. This includes declarations for
+                            release for free circulation, placement in
+                            customs warehouse, provisional declaration
+                            and temporary admission. The code has been
+                            introduced so that the customs
+                            representative does not have to choose
+                            between the codes "IMMEDIATE_RELEASE_IMPORT"
+                            and "WAREHOUSE_RELEASE".
                         </td>
                     </tr>
                     <tr>
                         <td>TRANSIT_IMPORT</td>
                         <td>Transittering</td>
-                        <td>Transittering som kun skal grensepasseres i
-                            NCTS og fullføres av autorisert mottaker på
-                            lossested.
+                        <td>
+                            Transit import that should only be submitted for border crossing in NCTS,
+                            and be completed by authorized recipient at the location of unloading.
                         </td>
                     </tr>
                     <tr>
                         <td>TRANSIT_RELEASE</td>
                         <td>Oppstart transittering</td>
-                        <td>Transittering som skal startes opp av
-                            Tolletaten enten i norsk eller svensk NCTS
-                            ifm at transporten ankommer grensen
+                        <td>
+                            Transit which is to be initiated by Norwegian Customs in Norwegian or
+                            Swedish NCTS when the transport arrives at the border.
                         </td>
                     </tr>
                     <tr>
                         <td>IMMEDIATE_RELEASE_VOEC</td>
                         <td>VOEC-sendinger</td>
-                        <td>Sendinger som er unntatt deklareringsplikt og som kan disponeres fritt etter innpassering
+                        <td>
+                            Consignments which are exempt from declaration, and are
+                            released immediately after crossing the border.
                         </td>
                     </tr>
                     <tr>
                         <td>COLLECTIVE_RELEASE</td>
                         <td>Samlefortolling</td>
-                        <td>Varer som skal samlefortolles i forbindelse med lossing.
-                            Deklarasjon er ikke innlevert på tidspunktet for grensekryssingen.
+                        <td>
+                            Goods that are to be collectively customs cleared upon unloading.
+                            Declaration has not been submitted at the time of border crossing
                         </td>
                     </tr>
                     <tr>
                         <td>WAREHOUSE_RELEASE</td>
                         <td>Innlegg på tollager</td>
-                        <td>Forsendelser hvor det på forhånd er innlevert en
-                            deklarasjon for innlegg på tollager eller hvor sendingen
-                            blir godsregistrert før grensepassering
+                        <td>
+                            Consignments for which a declaration for placement in
+                            a customs warehouse has been submitted in advance or
+                            where the consignment will be goods registered before
+                            crossing the border
                         </td>
                     </tr>
                     <tr>
                         <td>DOCUMENTS_NOT_OBLIGED_RELEASE</td>
-                        <td>Dokumenter</td>
-                        <td>Forsendelser som har innhold i henhold til
-                            §4-1-17/18/19/20/21/22/23/25/26/27/28/29 i
-                            vareførselsforskriften og er unntatt
-                            deklarasjonsplikt
+                        <td>Documents</td>
+                        <td>Consignments containing goods as described in Movement of Goods
+                            Regulations §4-1-17/18/19/20/21/22/23/25/26/27/28/29
+                            and that are exempt from declaration
                         </td>
                     </tr>
                     <tr>
                         <td>ATA_CARNET</td>
                         <td>ATA carnet</td>
-                        <td>Forsendelser som er forhåndsdeklarert i henhold til
-                            ATA-konvensjonen, jf. vareførselsforskriften § 4-6-2
+                        <td>Consignments predeclared according to the
+                            ATA convention, as described in Movement of Goods
+                            Regulations § 4-6-2
                         </td>
                     </tr>
                     <tr>
                         <td>TIR_CARNET</td>
                         <td>TIR Carnet</td>
-                        <td>Forsendelse som sendes i henhold til
-                            TIR-konvensjonen, jf. vareførselsforskriften § 4-3-2
+                        <td>Consignments sent according to the TIR convention,
+                            as described in Movement of Goods Regulations §
+                            4-3-2
                         </td>
                     </tr>
                     <tr>
                         <td>NATO_FORM_302</td>
-                        <td>NATO Formular 302</td>
-                        <td>Forsendelse håndteres som NATO-materiell under formular 302
+                        <td>NATO Form 302</td>
+                        <td>Consignment handled as NATO material under form 302.
                         </td>
                     </tr>
                     </tbody>
@@ -8401,113 +8413,116 @@
 
                 <h4 id="outgoingprocedure">Outgoing Procedure</h4>
                 <p>
-                    Disse kodene skal brukes i melding om forsendelse for å
-                    fortelle om hvilken tollprosedyre forsendelsen er underlagt
-                    ut av EU/fram til Norge-grensen. Denne opplysningen er
-                    nødvendig å avgi når grensekryssingen skjer på
-                    landeveisgrensen mellom Norge/Sverige eller Norge/Finland,
-                    og skyldes grensetoll-samarbeidsavtalene med Sverige og
-                    Finland. Når grensekryssingen skjer på annen måte er det
-                    ikke nødvendig å gi denne opplysningen.
+                    These codes should be used in the consignment notification to indicate
+                    which customs procedure the consignment is subject to outside the EU
+                    and up to the Norwegian border. This information is necessary to provide
+                    when the border crossing occurs at the road border between Norway/Sweden
+                    or Norway/Finland, due to the border customs cooperation agreements with
+                    Sweden and Finland. When the border crossing occurs in any other way,
+                    it is not necessary to provide this information.
                 </p>
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">Norsk betegnelse</th>
-                        <th scope="col">Beskrivelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">Norwegian designation</th>
+                        <th scope="col">Description</th>
                     </tr>
                     </thead>
                     <tbody>
                     <tr>
                         <td>TRA</td>
                         <td>Transittering</td>
-                        <td>Kode som brukes når valgt Tollprosedyre er Direktefortolling for å
-                            angi om prosedyren fram til grensen er transittering
+                        <td>
+                            The code used when the selected customs procedure is direct clearance
+                            to indicate whether the procedure up to the border is transit
                         </td>
                     </tr>
                     <tr>
                         <td>EXP</td>
                         <td>Eksport</td>
-                        <td>Kode som brukes når valgt Tollprosedyre er Direktefortolling for å
-                            angi om prosedyren fram til grensen er eksport
+                        <td>
+                            The code used when the selected customs procedure is direct clearance
+                            to indicate whether the procedure up to the border is export
                         </td>
                     </tr>
                     <tr>
                         <td>TRE</td>
-                        <td>Eksport og transittering</td>
-                        <td>Kode som brukes for å angi at prosedyren fram til grensen er eksport og transittering</td>
+                        <td>Export and transit</td>
+                        <td>Code used to indicate that the procedure up to the border is export and transit</td>
                     </tr>
                     </tbody>
                 </table>
 
                 <h4 id="additionalpreviousdocumenttype">Additional Previous Document Type</h4>
                 <p>
-                    Disse kodene er etablert som et tillegg til CL228 PreviousDocumentsType og kodene brukes
-                    sammen med de øvrige kodene fra PreviousDocumentType. De skal benyttes i melding om forsendelse
-                    når forsendelsen skal knyttes til en tolldeklarasjon eller en transittering som skal startes opp
-                    på grensen eller for å angi et godsnummer. Dersom valgt tollprosedyre (se kodeverk ImportProcedure)
-                    er
-                    <i>Overgang
-                        til fri
-                        disponering</i> eller <i>Innlegg på tollager</i>, må dette objektet alltid fylles ut med kode =
-                    CUDE.
+                    These codes are established as an addition to CL228 PreviousDocumentsType,
+                    and they are used together with the other codes from PreviousDocumentType.
+                    They should be used in the consignment notification when the consignment
+                    is to be linked to a customs declaration or a transit procedure to be
+                    initiated at the border or to provide a goods number. If the selected customs procedure (see
+                    code set
+                    ImportProcedure) is <i>Immediate release import</i> or
+                    <i>Warehouse release</i>, this object must always contain the code = CUDE.
                 </p>
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">Norsk betegnelse</th>
-                        <th scope="col">Beskrivelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">Norwegian designation</th>
+                        <th scope="col">Description</th>
                     </tr>
                     </thead>
                     <tbody>
                     <tr>
                         <td>CUDE</td>
                         <td>Tolldeklarasjon</td>
-                        <td>Kode som skal brukes dersom det er deklarasjonsID og ikke
-                            typeOfReference som skal fylles ut på previousDocuments-objektet
+                        <td>
+                            Code to be used if DeclarationID, and not typeOfReference,
+                            is to be used in the previousDocuments-object
                         </td>
                     </tr>
                     <tr>
                         <td>RETR</td>
                         <td>Oppstart transittering</td>
-                        <td>Kode som skal brukes dersom det er en LRN til transitteringsdeklarasjonen
-                            som fylles ut i referenceNumber på previousDocuments-objektet
+                        <td>
+                            Code to be used if there is an LRN to transit-declaration to be filled
+                            out as the referenceNumber in the previousDocuments-object
                         </td>
                     </tr>
                     <tr>
                         <td>GONU</td>
                         <td>Godsnummer</td>
-                        <td>Kode for å angi godsnummer for varer som skal
-                            godsregistreres
+                        <td>Code when goods number for goods to be registered
+                            are used
                         </td>
                     </tr>
                     <tr>
                         <td>C624</td>
-                        <td>NATO formular 302</td>
-                        <td>Kode som skal brukes når det er referansen til et NATO formular som skal fylles
-                            ut i referenceNumber på previousDocuments-objektet
+                        <td>NATO Form 302</td>
+                        <td>Code to be used when the reference to a NATO form should be entered in
+                            the referenceNumber field of the previousDocuments object
                         </td>
                     </tr>
                     </tbody>
                 </table>
 
-                <h4 id="tb_eksporttype">TB_EKSPORTTYPE</h4>
+                <h4 id="tb_eksporttype">TB_EXPORTTYPE</h4>
                 <p>
-                    Disse kodene skal brukes i melding om forsendelse når forsendelsen er deklarert for
-                    eksport ut av EU.
-                    Kodene skal angis i feltet "typeOfExport", og understøtter de ulike eksport-typene.
-                    Eks: Dersom valgt utgående tollprosedyre (se kodeverk OutgoingProcedure) er eksport,
-                    må dette objektet fylles ut med riktig kode fra tabellen under.
+                    These codes should be used in the consignment notification when the
+                    consignment is declared for export outside of the EU. The codes should be placed
+                    in the typeOfExport-attribute. They support different types of export.
+                    For example, if the selected outgoing customs
+                    procedure (see code set OutgoingProcedure) is <i>export</i>, this object
+                    must contain the correct code from the table below.
                 </p>
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">Norsk betegnelse</th>
-                        <th scope="col">Beskrivelse</th>
-                        <th scope="col">Krav til innhold i feltet "exportID"</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">Norwegian designation</th>
+                        <th scope="col">Description</th>
+                        <th scope="col">"exportID" requirements</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -8515,35 +8530,36 @@
                         <td>AES_EXPORT</td>
                         <td>AES</td>
                         <td>
-                            Eksport fra EU. Automatisk utførselsbekreftelse og bare unntaksvis behov for manuell
-                            behandling.
+                            Export from the EU. Automatic export confirmation,
+                            only exceptionally needing manual processing.
                         </td>
                         <td>
-                            <p>18 tegn</p>
-                            <p>Eksempel: <strong>24SE0123456789ABCD</strong></p>
+                            <p>18 characters</p>
+                            <p>Example: <strong>24SE0123456789ABCD</strong></p>
                         </td>
                     </tr>
                     <tr>
                         <td>EUEIR_EXPORT</td>
                         <td>EUEIR</td>
-                        <td>Eksport fra Sverige. Ingen videre oppfølging for Tolletaten ifm
-                            ankomst og innpassering. Medfører ikke behov for manuell ekspedisjon på
-                            grensen.
+                        <td>
+                            Export from Sweden. No further follow-up required by Norwegian
+                            Customs upon arrival at the border and entry into Norway.
+                            This does not require manual processing at the border.
                         </td>
                         <td>
-                            <p>inntil 35 tegn</p>
-                            <p>Eksempel: <strong>SE009251-20230602-24</strong></p>
+                            <p>up to 35 characters</p>
+                            <p>Example: <strong>SE009251-20230602-24</strong></p>
                         </td>
                     </tr>
                     <tr>
                         <td>EIDR_EXPORT</td>
                         <td>EIDR</td>
                         <td>
-                            Eksport fra Sverige (Entry In Declarants Record). Behandles på samme måte som AES-eksport
+                            Export from Sweden (Entry In Declarants Record). Handled in the same way as AES export.
                         </td>
                         <td>
-                            <p>18 tegn, de to første tegnene må være tall, de to neste må være SE og de 16. og 17. tegnene må være "AE"</p>
-                            <p>Eksempel: <strong>24SE0123456789AAED</strong></p>
+                            <p>18 characters, the first two characters must be digits, the next two must be SE, and the 16th and 17th characters must be "AE"</p>
+                            <p>Example: <strong>24SE0123456789AAED</strong></p>
                         </td>
                     </tr>
                     </tbody>
@@ -8552,64 +8568,62 @@
 
                 <h4 id="incompletedocumentationreason">IncompleteDocumentationReason</h4>
                 <p>
-                    Disse kodene kan returneres i valideringen av melding om forsendelse når en eller flere opplysninger
-                    mangler for at meldingen skal være fullstendig. De manglende opplysningene må være sendt inn senest
-                    ved ankomst til grensen.
+                    These codes are returned when validating consignment notifications, if the message is
+                    incomplete.
+                    The missing information must be submitted at the latest when the transport arrives at the
+                    border.
                 </p>
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">Beskrivelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">Description</th>
                     </tr>
                     </thead>
                     <tbody>
                     <tr>
                         <td>INCOMPLETE_CUDE_DOCUMENTATION</td>
                         <td>
-
-                            Skyldes at tolldeklarasjons-id ikke er oppgitt i PreviousDocuments-listen når
-                            ConsignmentHouseLevel&rarr;ImportProcedure&rarr;ImportProcedure er satt til
-                            IMMEDIATE_RELEASE_IMPORT eller WAREHOUSE_RELEASE.
+                            When customs declaration ID is not given in the PreviousDocuments list and
+                            ConsignmentHouseLevel&rarr;ImportProcedure&rarr;ImportProcedure is either
+                            IMMEDIATE_RELEASE_IMPORT or WAREHOUSE_RELEASE.
                         </td>
                     </tr>
                     <tr>
                         <td>INCOMPLETE_EXP_DOCUMENTATION</td>
                         <td>
-                            Skyldes at eksportype og/eller eksportID ikke er oppgitt i ExportFromEu-listen når
-                            ConsignmentHouseLevel&rarr;ImportProcedure&rarr;OutgoingProcedure er satt til EXP.
+                            When export type and/or export ID is not given in the ExportFromEu list and
+                            ConsignmentHouseLevel&rarr;ImportProcedure&rarr;OutgoingProcedure is EXP.
                         </td>
                     </tr>
                     <tr>
                         <td>INCOMPLETE_TRA_DOCUMENTATION</td>
                         <td>
-                            Skyldes at MRN til transitteringsdeklarasjon ikke er oppgitt
-                            i PreviousDocuments-listen når
-                            ConsignmentHouseLevel&rarr;ImportProcedure&rarr;ImportProcedure er satt til
-                            TRANSIT_IMPORT eller når
-                            ConsignmentHouseLevel&rarr;ImportProcedure&rarr;OutgoingProcedure er satt til TRA.
+                            When the MRN of the transit declaration is not given in the PreviousDocuments list and
+                            ConsignmentHouseLevel&rarr;ImportProcedure&rarr;ImportProcedure is
+                            TRANSIT_IMPORT or
+                            ConsignmentHouseLevel&rarr;ImportProcedure&rarr;OutgoingProcedure is TRA.
                         </td>
                     </tr>
                     <tr>
                         <td>INCOMPLETE_VOEC_DOCUMENTATION</td>
                         <td>
-                            Skyldes at ConsignmentHouseLevel&rarr;GoodsItem er ufullstendig
-                            når ConsignmentHouseLevel&rarr;ImportProcedure&rarr;ImportProcedure
-                            er satt til IMMEDIATE_RELEASE_VOEC.
+                            When ConsignmentHouseLevel&rarr;GoodsItem is incomplete
+                            and ConsignmentHouseLevel&rarr;ImportProcedure&rarr;ImportProcedure
+                            is IMMEDIATE_RELEASE_VOEC.
                         </td>
                     </tr>
                     <tr>
                         <td>INCOMPLETE_DOCUMENTATION</td>
                         <td>
-                            Skyldes at det mangler annen informasjon enn det
-                            som var mulig å identifisere vha de øvrige 4 kodene over.
+                            When other information than the 4 types mentioned above is missing.
                         </td>
+                    </tr>
                     <tr>
                         <td>INCOMPLETE_CUDE_VALIDATION</td>
                         <td>
-                            Skyldes at vi ikke er i stand til å validere
-                            tolldeklarasjonen mot TVINN på grunn av tekniske
-                            problemer.
+                            When we are not able to validate the customs
+                            declaration in Tvinn because of technical problems.
                         </td>
                     </tr>
                     <tr>
@@ -8643,15 +8657,19 @@
                     </tr>
                     </tbody>
                 </table>
+                <p><br/></p>
+
                 <h4 id="tb_location_of_border_crossing_permit">LocationOfBorderCrossingPermit</h4>
                 <p>
-                    Disse kodene korresponderer til faktiske grenseoverganger. Når en transportør med transporttillatelse melder inn transportmelding, skal feltet "locationOfBorderCrossingPermit" fylles ut med den av disse kodene som korresponderer med overgangen som faktisk vil bli brukt.
+                    These codes correspond to actual border crossings. When a carrier with a transport permit
+                    submits a transport, the field "locationOfBorderCrossingPermit" must be populated
+                    with the code that corresponds to the crossing that will actually be used.
                 </p>
                 <table>
                     <thead>
                     <tr>
-                        <th scope="col">Kode</th>
-                        <th scope="col">Beskrivelse</th>
+                        <th scope="col">Code</th>
+                        <th scope="col">Description</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -8808,15 +8826,14 @@
                 <p><br/></p>
             </div>
         </div>
-
-
     </div>
-
 </main>
-<button id="scrollToTopBtn" title="Go to top">Til toppen</button>
+<button id="scrollToTopBtn" title="Go to top">To top</button>
 
 <footer role="contentinfo">
-    <a href="https://www.toll.no/" class="footerLink">Tolletaten</a> 2026 | <a href="https://www.toll.no/no/om-tolletaten/kontakt-oss/" class="footerLink">Kontakt oss</a>
+    <a href="https://www.toll.no/en/" class="footerLink">Norwegian Customs</a> 2026 |
+    <a href="https://www.toll.no/en/about-norwegian-customs/contact-us/"
+       class="footerLink">Contact us</a>
 </footer>
 
 </body>
