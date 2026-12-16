@@ -1,0 +1,21 @@
+<header class="docs-header">
+    <a href="{{ docs_text.home_url | relative_url }}">
+        <img src="{{ '/media/toll-logo/logo-toll.svg' | relative_url }}" alt="Tolletaten" class="logo"/>
+    </a>
+
+    <div class="docs-header__actions">
+        {%- if page.alternate_url %}
+        <a href="{{ page.alternate_url }}" class="nav-language-button" hreflang="{{ docs_text.other_lang }}">
+            <div class="lang_nav">
+                <span>{{ docs_text.language_code }}</span>
+                <img class="flag-rounded" src="{{ docs_text.flag | relative_url }}" alt="{{ docs_text.change_language }}">
+            </div>
+        </a>
+        {%- endif %}
+        <button type="button" class="docs-nav-toggle" aria-controls="docs-nav" aria-expanded="true"
+                data-label-open="{{ docs_text.menu_open }}" data-label-close="{{ docs_text.menu_close }}" hidden>
+            <span class="docs-nav-toggle__icon" aria-hidden="true">✕</span>
+            <span class="docs-nav-toggle__label">{{ docs_text.menu_close }}</span>
+        </button>
+    </div>
+</header>

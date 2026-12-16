@@ -1,0 +1,29 @@
+name: Valider nettsted
+
+on:
+  pull_request:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-check:
+    name: Bygg med Jekyll og sjekk lenker
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hent koden
+        uses: actions/checkout@v5
+
+      # Samme bygger som GitHub Pages bruker. Steget publiserer ingenting.
+      - name: Bygg nettstedet
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - name: Sjekk lokale lenker, anker og sidemeny
+        run: python3 tools/check_site.py _site

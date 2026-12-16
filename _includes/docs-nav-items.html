@@ -1,0 +1,35 @@
+{%- comment -%}
+  Rendrer ett nivå i sidemenyen og kaller seg selv for underkategorier.
+  Parametre: items (menypunkter) og group (name for <details> på dette nivået,
+  slik at bare én kategori er åpen per søskengruppe).
+  Liquid-variabler er globale, så ingen docs_nav_*-verdier brukes etter det
+  rekursive kallet.
+{%- endcomment -%}
+{%- for docs_nav_item in include.items -%}
+    {%- assign docs_nav_title = docs_nav_item[docs_nav_title_key] | default: docs_nav_item[docs_nav_other_title_key] -%}
+    {%- assign docs_nav_url = docs_nav_item[docs_nav_url_key] -%}
+    {%- assign docs_nav_translated = true -%}
+    {%- if docs_nav_url == nil or docs_nav_url == '' -%}
+        {%- assign docs_nav_url = docs_nav_item[docs_nav_other_url_key] -%}
+        {%- assign docs_nav_translated = false -%}
+    {%- endif -%}
+    {%- if docs_nav_item.children -%}
+        {%- assign docs_nav_branch = docs_nav_item | jsonify -%}
+        {%- assign docs_nav_child_group = include.group | append: '-' | append: forloop.index %}
+            <li class="docs-nav__item">
+                <details class="docs-nav__group" name="{{ include.group }}"{% if docs_nav_branch contains docs_nav_current %} open{% endif %}>
+                    <summary class="docs-nav__summary">{{ docs_nav_title }}</summary>
+                    <ul class="docs-nav__list">
+                        {%- if docs_nav_url -%}
+                            {%- assign docs_nav_label = docs_text.overview -%}
+                            {%- include docs-nav-link.html -%}
+                        {%- endif -%}
+                        {%- include docs-nav-items.html items=docs_nav_item.children group=docs_nav_child_group %}
+                    </ul>
+                </details>
+            </li>
+    {%- else -%}
+        {%- assign docs_nav_label = docs_nav_title -%}
+        {%- include docs-nav-link.html -%}
+    {%- endif -%}
+{%- endfor -%}

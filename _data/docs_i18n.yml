@@ -1,0 +1,36 @@
+# Språktekster for felles layout og sidemeny på dokumentasjonssidene.
+# "no" og "NO" må stå i anførselstegn; ellers tolker YAML dem som false.
+
+"no":
+  other_lang: en
+  home_url: /index.html
+  skip_to_content: Hopp til innhold
+  nav_label: Dokumentasjon
+  menu_open: Meny
+  menu_close: Lukk meny
+  overview: Oversikt
+  untranslated: "(engelsk)"
+  language_code: "NO"
+  flag: /media/flag/NO-flag.svg
+  change_language: Bytt språk
+  organisation: Tolletaten
+  organisation_url: https://www.toll.no/
+  contact: Kontakt oss
+  contact_url: https://www.toll.no/no/om-tolletaten/kontakt-oss/
+
+en:
+  other_lang: "no"
+  home_url: /index-EN.html
+  skip_to_content: Skip to content
+  nav_label: Documentation
+  menu_open: Menu
+  menu_close: Close menu
+  overview: Overview
+  untranslated: "(Norwegian)"
+  language_code: EN
+  flag: /media/flag/EN-flag.svg
+  change_language: Change language
+  organisation: Norwegian Customs
+  organisation_url: https://www.toll.no/en/
+  contact: Contact us
+  contact_url: https://www.toll.no/en/about-norwegian-customs/contact-us/

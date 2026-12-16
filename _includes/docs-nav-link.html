@@ -1,0 +1,11 @@
+{%- comment -%}
+  Rendrer én menylenke. Forventer docs_nav_url, docs_nav_label og docs_nav_translated.
+{%- endcomment -%}
+{%- if docs_nav_url contains '://' -%}
+    {%- assign docs_nav_href = docs_nav_url -%}
+{%- else -%}
+    {%- assign docs_nav_href = docs_nav_url | relative_url -%}
+{%- endif %}
+            <li class="docs-nav__item">
+                <a class="docs-nav__link" href="{{ docs_nav_href }}"{% if docs_nav_url == page.url %} aria-current="page"{% endif %}{% unless docs_nav_translated %} hreflang="{{ docs_text.other_lang }}"{% endunless %}>{{ docs_nav_label }}{% unless docs_nav_translated %} {{ docs_text.untranslated }}{% endunless %}</a>
+            </li>

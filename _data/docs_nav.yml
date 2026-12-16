@@ -1,0 +1,200 @@
+# Felles menystruktur for dokumentasjonssidene under /api.
+#
+# Hvert menypunkt har tittel og URL per språk:
+#   title_no / title_en  – teksten i norsk og engelsk meny
+#   url_no   / url_en    – siden på hvert språk, skrevet fra roten av nettstedet
+#
+# Mangler URL på ett språk, lenker menyen til siden på det andre språket og
+# merker lenken med «(engelsk)» eller «(Norwegian)». Mangler tittel, brukes
+# tittelen fra det andre språket.
+#
+# Punkter med children vises som sammenleggbare kategorier. Har kategorien
+# også en egen side, vises den som «Oversikt» øverst i kategorien.
+
+- title_no: Melde og opplysning
+  title_en: Notification and Disclosure
+  url_no: /api/mo/melde-og-opplysning.html
+  url_en: /api/mo/melde-og-opplysning-EN.html
+  children:
+    - title_no: Funksjonell beskrivelse av tjenesten
+      title_en: Functional description of the service
+      url_no: /api/mo/funksjonell-beskrivelse-av-tjenesten.html
+      url_en: /api/mo/funksjonell-beskrivelse-av-tjenesten-EN.html
+    - title_no: Spørre-API
+      title_en: Query API
+      url_no: /api/mo/beskrivelse-av-sporre-api.html
+      url_en: /api/mo/beskrivelse-av-sporre-api-EN.html
+    - title_no: Koblings-API
+      title_en: Relation API
+      url_no: /api/mo/beskrivelse-av-koblings-api.html
+      url_en: /api/mo/beskrivelse-av-koblings-api-EN.html
+    - title_no: Ankomst-API
+      title_en: Arrival API
+      url_no: /api/mo/beskrivelse-av-ankomst-api.html
+      url_en: /api/mo/beskrivelse-av-ankomst-api-EN.html
+      children:
+        - title_en: movement-arrival-api
+          url_en: /api/mo/movement-arrival-api.html
+    - title_no: Informasjon og meldinger
+      title_en: Information and messages
+      url_no: /api/mo/informasjon-og-meldinger.html
+      url_en: /api/mo/informasjon-og-meldinger-EN.html
+      children:
+        - title_no: Hvordan sende inn meldinger
+          title_en: How to submit messages
+          url_no: /api/mo/hvordan-sende-inn-meldinger.html
+          url_en: /api/mo/hvordan-sende-inn-meldinger-EN.html
+          children:
+            - title_no: Kobling, oppdatering og sletting
+              title_en: Linking, updating and deleting
+              url_no: /api/mo/kobling-oppdatering-og-sletting.html
+              url_en: /api/mo/kobling-oppdatering-og-sletting-EN.html
+            - title_no: Fremlegging og kontrolldirigering
+              title_en: Presentation and control routing
+              url_no: /api/mo/fremlegging-og-kontrolldirigering.html
+              url_en: /api/mo/fremlegging-og-kontrolldirigering-EN.html
+        - title_no: Synkrone valideringsfeil
+          title_en: Synchronous validation errors
+          url_no: /api/mo/synkrone-valideringsfeil.html
+          url_en: /api/mo/synkrone-valideringsfeil-EN.html
+        - title_no: Asynkrone valideringsfeil
+          title_en: Asynchronous validation errors
+          url_no: /api/mo/asynkrone-valideringsfeil.html
+          url_en: /api/mo/asynkrone-valideringsfeil-EN.html
+        - title_no: Ufullstendig dokumentasjon
+          title_en: Incomplete documentation
+          url_no: /api/mo/ufullstendig-dokumentasjon.html
+          url_en: /api/mo/ufullstendig-dokumentasjon-EN.html
+    - title_no: Sentrale dataelementer og meldinger
+      title_en: Central data elements and messages
+      url_no: /api/mo/sentrale-dataelementer.html
+      url_en: /api/mo/sentrale-dataelementer-EN.html
+    - title_no: Utfyllingsprosedyrer
+      title_en: Completion procedures
+      children:
+        - title_no: Vei/ferge
+          title_en: Road/ferry
+          url_no: /api/mo/prosedyre-mo-vei-ferge.html
+          url_en: /api/mo/prosedyre-mo-vei-ferge-EN.html
+          children:
+            - title_en: movement-road-api-v2
+              url_en: /api/mo/movement-road-api-v2.html
+            - title_en: movement-road-query-api-v2
+              url_en: /api/mo/movement-road-query-api-v2.html
+            - title_en: movement-presentation-api
+              url_en: /api/mo/movement-presentation-api.html
+            - title_en: movement-routing-api
+              url_en: /api/mo/movement-routing-api.html
+        - title_no: Fly
+          title_en: Air
+          url_no: /api/mo/prosedyre-mo-fly.html
+          url_en: /api/mo/prosedyre-mo-fly-EN.html
+          children:
+            - title_en: movement-air-api
+              url_en: /api/mo/movement-air-api.html
+            - title_en: movement-air-query-api
+              url_en: /api/mo/movement-air-query-api.html
+            - title_en: movement-presentation-api
+              url_en: /api/mo/movement-presentation-api.html
+            - title_en: movement-routing-api
+              url_en: /api/mo/movement-routing-api.html
+        - title_no: Tog
+          title_en: Rail
+          url_no: /api/mo/prosedyre-mo-tog.html
+          url_en: /api/mo/prosedyre-mo-tog-EN.html
+          children:
+            - title_en: movement-rail-api
+              url_en: /api/mo/movement-rail-api.html
+            - title_en: movement-rail-query-api
+              url_en: /api/mo/movement-rail-query-api.html
+            - title_en: movement-presentation-api
+              url_en: /api/mo/movement-presentation-api.html
+            - title_en: movement-routing-api
+              url_en: /api/mo/movement-routing-api.html
+        - title_no: Sjø
+          title_en: Maritime
+          url_no: /api/mo/prosedyre-mo-sjo.html
+          url_en: /api/mo/prosedyre-mo-sjo-EN.html
+          children:
+            - title_en: movement-maritime-api
+              url_en: /api/mo/movement-maritime-api.html
+            - title_en: movement-maritime-query-api
+              url_en: /api/mo/movement-maritime-query-api.html
+            - title_en: movement-presentation-api
+              url_en: /api/mo/movement-presentation-api.html
+            - title_en: movement-routing-api
+              url_en: /api/mo/movement-routing-api.html
+
+- title_no: ICS2-forsendelser
+  title_en: ICS2 – Consignments
+  url_no: /api/ics2/ics2-forsendelser.html
+  url_en: /api/ics2/ics2-forsendelser-EN.html
+  children:
+    - title_en: Movement – Presentation
+      url_en: /api/mo/movement-presentation-api.html
+    - title_en: Movement – Routing
+      url_en: /api/mo/movement-routing-api.html
+
+- title_no: Kodeverk
+  title_en: Code sets
+  url_no: /api/mo/mo-kodeverk.html
+  url_en: /api/mo/mo-kodeverk-EN.html
+
+- title_no: Dokumentopplastning
+  title_en: Document upload
+  url_no: /api/document/document-api.html
+  url_en: /api/document/document-api-EN.html
+  children:
+    - title_no: API-dokumentasjon
+      title_en: API documentation
+      url_en: /api/document/document-api-link.html
+
+- title_no: Maskinporten integrasjonsguide
+  title_en: Maskinporten integration guide
+  url_no: /api/maskinporten/index-maskinporten-integration.html
+  url_en: /api/maskinporten/index-maskinporten-integration-EN.html
+  children:
+    - title_no: Bestille sertifikat
+      title_en: Order a certificate
+      url_no: /api/maskinporten/bestille-sertifikat.html
+      url_en: /api/maskinporten/bestille-sertifikat-EN.html
+      children:
+        - title_no: Norsk virksomhet
+          title_en: Norwegian business
+          url_no: /api/maskinporten/bestille-sertifikat-norsk.html
+          url_en: /api/maskinporten/bestille-sertifikat-norsk-EN.html
+        - title_no: Utenlandsk virksomhet
+          title_en: Foreign business
+          url_no: /api/maskinporten/bestille-sertifikat-utenlandsk.html
+          url_en: /api/maskinporten/bestille-sertifikat-utenlandsk-EN.html
+    - title_no: Onboarding
+      title_en: Onboarding
+      url_no: /api/maskinporten/onboarding.html
+      url_en: /api/maskinporten/onboarding-EN.html
+    - title_no: Teknisk integrasjon
+      title_en: Technical integration
+      url_no: /api/maskinporten/teknisk-integrasjon.html
+      url_en: /api/maskinporten/teknisk-integrasjon-EN.html
+    - title_no: Hva er Maskinporten?
+      title_en: What is Maskinporten?
+      url_no: /api/maskinporten/hva-er-maskinporten.html
+      url_en: /api/maskinporten/hva-er-maskinporten-EN.html
+
+- title_no: Åpne data
+  title_en: Open data
+  url_no: https://data.toll.no/
+  url_en: https://data.toll.no/
+
+- title_no: Deklarasjon
+  title_en: Declaration
+  url_no: /api/goodsdeclaration/goodsdeclaration.html
+  url_en: /api/goodsdeclaration/goodsdeclaration-EN.html
+  children:
+    - title_no: Datadeling
+      title_en: Data sharing
+      url_no: /api/goodsdeclaration/datadeling.html
+      url_en: /api/goodsdeclaration/datadeling-EN.html
+      children:
+        - title_no: API-dokumentasjon
+          title_en: API documentation
+          url_en: /api/goodsdeclaration/goodsdeclaration-goodsitem-stream-v1.html

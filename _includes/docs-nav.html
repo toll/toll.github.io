@@ -1,0 +1,14 @@
+{%- comment -%}
+  Sidemenyen bygges fra _data/docs_nav.yml. Grenen som inneholder gjeldende side
+  rendres åpen, og lenken til siden får aria-current="page".
+{%- endcomment -%}
+{%- assign docs_nav_title_key = 'title_' | append: docs_lang -%}
+{%- assign docs_nav_url_key = 'url_' | append: docs_lang -%}
+{%- assign docs_nav_other_title_key = 'title_' | append: docs_text.other_lang -%}
+{%- assign docs_nav_other_url_key = 'url_' | append: docs_text.other_lang -%}
+{%- capture docs_nav_current %}"{{ page.url }}"{% endcapture %}
+    <nav id="docs-nav" class="docs-nav" aria-label="{{ docs_text.nav_label }}">
+        <ul class="docs-nav__list docs-nav__list--root">
+            {%- include docs-nav-items.html items=site.data.docs_nav group="docs-nav" %}
+        </ul>
+    </nav>

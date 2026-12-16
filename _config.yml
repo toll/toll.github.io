@@ -1,0 +1,10 @@
+# Jekyll-oppsett for toll.github.io. GitHub Pages bygger nettstedet automatisk.
+#
+# Dokumentasjonssidene under /api har front matter og rendres med
+# _layouts/api.html. Filer uten front matter, som index.html og index-EN.html,
+# kopieres uendret. Sidemenyen defineres i _data/docs_nav.yml.
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor

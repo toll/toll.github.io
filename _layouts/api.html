@@ -1,0 +1,49 @@
+{%- comment -%}
+  Felles layout for dokumentasjonssidene under /api.
+  Siden angir lang, title, description og alternate_url (språkbytte) i front matter,
+  og innholdet starter med sidens eget <main>-element.
+{%- endcomment -%}
+{%- if page.lang == 'en' -%}
+    {%- assign docs_lang = 'en' -%}
+{%- else -%}
+    {%- assign docs_lang = 'no' -%}
+{%- endif -%}
+{%- assign docs_text = site.data.docs_i18n[docs_lang] -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: docs_lang }}">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ page.title }}</title>
+    {%- if page.description %}
+    <meta name="description" content="{{ page.description }}">
+    {%- endif %}
+    <meta name="author" content="Tolletaten">
+    <link rel="stylesheet" href="{{ '/style/api.css' | relative_url }}">
+    <link rel="icon" href="{{ '/media/toll-logo/favicon.ico' | relative_url }}"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <meta name="theme-color" content="#000000"/>
+    <link rel="shortcut icon" href="{{ '/media/toll-logo/logo32.png' | relative_url }}" type="image/png"/>
+    <link rel="apple-touch-icon" href="{{ '/media/toll-logo/logo152.png' | relative_url }}"/>
+    <link rel="apple-touch-icon-precomposed" href="{{ '/media/toll-logo/logo152.png' | relative_url }}"/>
+    <meta name="msapplication-TileColor" content="#FFFFFF"/>
+    <meta name="msapplication-TileImage" content="{{ '/media/toll-logo/logo152.png' | relative_url }}"/>
+    <script src="{{ '/js/docs-nav.js' | relative_url }}"></script>
+</head>
+<body>
+
+<a class="skip-link" href="#docs-content">{{ docs_text.skip_to_content }}</a>
+
+{% include docs-header.html %}
+
+<div class="docs-layout">
+{% include docs-nav.html %}
+
+    <div class="docs-content" id="docs-content">
+{{ content }}
+    </div>
+</div>
+
+{% include docs-footer.html %}
+
+</body>
+</html>
