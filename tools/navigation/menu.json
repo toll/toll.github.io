@@ -1,0 +1,163 @@
+{
+  "items": [
+    {
+      "label": { "no": "Melde og opplysning", "en": "Notification and Disclosure" },
+      "href": "api/mo/melde-og-opplysning.html",
+      "children": [
+        {
+          "label": { "no": "Funksjonell beskrivelse av tjenesten", "en": "Functional description of the service" },
+          "href": "api/mo/funksjonell-beskrivelse-av-tjenesten.html"
+        },
+        {
+          "label": { "no": "Spørre-API", "en": "Query API" },
+          "href": "api/mo/beskrivelse-av-sporre-api.html"
+        },
+        {
+          "label": { "no": "Koblings-API", "en": "Relation API" },
+          "href": "api/mo/beskrivelse-av-koblings-api.html"
+        },
+        {
+          "label": { "no": "Ankomst-API", "en": "Arrival API" },
+          "href": "api/mo/beskrivelse-av-ankomst-api.html",
+          "children": [
+            { "label": { "no": "movement-arrival-api", "en": "movement-arrival-api" }, "href": "api/mo/movement-arrival-api.html" }
+          ]
+        },
+        {
+          "label": { "no": "Informasjon og meldinger", "en": "Information and messages" },
+          "href": "api/mo/informasjon-og-meldinger.html",
+          "children": [
+            {
+              "label": { "no": "Hvordan sende inn meldinger", "en": "How to submit messages" },
+              "href": "api/mo/hvordan-sende-inn-meldinger.html",
+              "children": [
+                {
+                  "label": { "no": "Kobling, oppdatering og sletting", "en": "Linking, updating and deleting" },
+                  "href": "api/mo/kobling-oppdatering-og-sletting.html"
+                },
+                {
+                  "label": { "no": "Fremlegging og kontrolldirigering", "en": "Presentation and control routing" },
+                  "href": "api/mo/fremlegging-og-kontrolldirigering.html"
+                }
+              ]
+            },
+            {
+              "label": { "no": "Synkrone valideringsfeil", "en": "Synchronous validation errors" },
+              "href": "api/mo/synkrone-valideringsfeil.html"
+            },
+            {
+              "label": { "no": "Asynkrone valideringsfeil", "en": "Asynchronous validation errors" },
+              "href": "api/mo/asynkrone-valideringsfeil.html"
+            },
+            {
+              "label": { "no": "Ufullstendig dokumentasjon", "en": "Incomplete documentation" },
+              "href": "api/mo/ufullstendig-dokumentasjon.html"
+            }
+          ]
+        },
+        {
+          "label": { "no": "Sentrale dataelementer og meldinger", "en": "Central data elements and messages" },
+          "href": "api/mo/sentrale-dataelementer.html"
+        },
+        {
+          "label": { "no": "Utfyllingsprosedyrer", "en": "Completion procedures" },
+          "children": [
+            {
+              "label": { "no": "Vei/ferge", "en": "Road/ferry" },
+              "href": "api/mo/prosedyre-mo-vei-ferge.html",
+              "children": [
+                { "label": { "no": "movement-road-api-v2", "en": "movement-road-api-v2" }, "href": "api/mo/movement-road-api-v2.html" },
+                { "label": { "no": "movement-road-query-api-v2", "en": "movement-road-query-api-v2" }, "href": "api/mo/movement-road-query-api-v2.html" },
+                { "label": { "no": "movement-presentation-api", "en": "movement-presentation-api" }, "href": "api/mo/movement-presentation-api.html" },
+                { "label": { "no": "movement-routing-api", "en": "movement-routing-api" }, "href": "api/mo/movement-routing-api.html" }
+              ]
+            },
+            {
+              "label": { "no": "Fly", "en": "Air" },
+              "href": "api/mo/prosedyre-mo-fly.html",
+              "children": [
+                { "label": { "no": "movement-air-api", "en": "movement-air-api" }, "href": "api/mo/movement-air-api.html" },
+                { "label": { "no": "movement-air-query-api", "en": "movement-air-query-api" }, "href": "api/mo/movement-air-query-api.html" },
+                { "label": { "no": "movement-presentation-api", "en": "movement-presentation-api" }, "href": "api/mo/movement-presentation-api.html" },
+                { "label": { "no": "movement-routing-api", "en": "movement-routing-api" }, "href": "api/mo/movement-routing-api.html" }
+              ]
+            },
+            {
+              "label": { "no": "Tog", "en": "Rail" },
+              "href": "api/mo/prosedyre-mo-tog.html",
+              "children": [
+                { "label": { "no": "movement-rail-api", "en": "movement-rail-api" }, "href": "api/mo/movement-rail-api.html" },
+                { "label": { "no": "movement-rail-query-api", "en": "movement-rail-query-api" }, "href": "api/mo/movement-rail-query-api.html" },
+                { "label": { "no": "movement-presentation-api", "en": "movement-presentation-api" }, "href": "api/mo/movement-presentation-api.html" },
+                { "label": { "no": "movement-routing-api", "en": "movement-routing-api" }, "href": "api/mo/movement-routing-api.html" }
+              ]
+            },
+            {
+              "label": { "no": "Sjø", "en": "Maritime" },
+              "href": "api/mo/prosedyre-mo-sjo.html",
+              "children": [
+                { "label": { "no": "movement-maritime-api", "en": "movement-maritime-api" }, "href": "api/mo/movement-maritime-api.html" },
+                { "label": { "no": "movement-maritime-query-api", "en": "movement-maritime-query-api" }, "href": "api/mo/movement-maritime-query-api.html" },
+                { "label": { "no": "movement-presentation-api", "en": "movement-presentation-api" }, "href": "api/mo/movement-presentation-api.html" },
+                { "label": { "no": "movement-routing-api", "en": "movement-routing-api" }, "href": "api/mo/movement-routing-api.html" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": { "no": "ICS2-forsendelser", "en": "ICS2 – Consignments" },
+      "href": "api/ics2/ics2-forsendelser.html",
+      "children": [
+        { "label": { "no": "Movement – Presentation", "en": "Movement – Presentation" }, "href": "api/mo/movement-presentation-api.html" },
+        { "label": { "no": "Movement – Routing", "en": "Movement – Routing" }, "href": "api/mo/movement-routing-api.html" }
+      ]
+    },
+    {
+      "label": { "no": "Kodeverk", "en": "Code sets" },
+      "href": "api/mo/mo-kodeverk.html"
+    },
+    {
+      "label": { "no": "Dokumentopplastning", "en": "Document upload" },
+      "href": "api/document/document-api.html",
+      "children": [
+        { "label": { "no": "API-dokumentasjon", "en": "API documentation" }, "href": "api/document/document-api-link.html" }
+      ]
+    },
+    {
+      "label": { "no": "Maskinporten integrasjonsguide", "en": "Maskinporten integration guide" },
+      "href": "api/maskinporten/index-maskinporten-integration.html",
+      "children": [
+        {
+          "label": { "no": "Bestille sertifikat", "en": "Order a certificate" },
+          "href": "api/maskinporten/bestille-sertifikat.html",
+          "children": [
+            { "label": { "no": "Norsk virksomhet", "en": "Norwegian business" }, "href": "api/maskinporten/bestille-sertifikat-norsk.html" },
+            { "label": { "no": "Utenlandsk virksomhet", "en": "Foreign business" }, "href": "api/maskinporten/bestille-sertifikat-utenlandsk.html" }
+          ]
+        },
+        { "label": { "no": "Onboarding", "en": "Onboarding" }, "href": "api/maskinporten/onboarding.html" },
+        { "label": { "no": "Teknisk integrasjon", "en": "Technical integration" }, "href": "api/maskinporten/teknisk-integrasjon.html" },
+        { "label": { "no": "Hva er Maskinporten?", "en": "What is Maskinporten?" }, "href": "api/maskinporten/hva-er-maskinporten.html" }
+      ]
+    },
+    {
+      "label": { "no": "Åpne data", "en": "Open data" },
+      "href": "https://data.toll.no/"
+    },
+    {
+      "label": { "no": "Deklarasjon", "en": "Declaration" },
+      "href": "api/goodsdeclaration/goodsdeclaration.html",
+      "children": [
+        {
+          "label": { "no": "Datadeling", "en": "Data sharing" },
+          "href": "api/goodsdeclaration/datadeling.html",
+          "children": [
+            { "label": { "no": "API-dokumentasjon", "en": "API documentation" }, "href": "api/goodsdeclaration/goodsdeclaration-goodsitem-stream-v1.html" }
+          ]
+        }
+      ]
+    }
+  ]
+}
