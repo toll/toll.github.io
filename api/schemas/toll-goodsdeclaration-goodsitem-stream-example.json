@@ -41,6 +41,7 @@
           }
         },
 
+        "NationalNatureOfTransaction": 11,
         "Consignment": {
           "Consignor": {
             "Name": "Exporter GmbH",
@@ -52,6 +53,9 @@
             "Name": "Importer AS"
           },
           "ContainerIndicator": 1,
+          "Packaging": {
+            "NumberOfPackages": 2
+          },
           "CustomsOfficeHandlingDeclaration": {
             "ReferenceNumber": "NO446001"
           },
@@ -66,6 +70,9 @@
             "ActiveBorderTransportMeans": {
               "Nationality": "DE"
             }
+          },
+          "Warehouse": {
+            "NationalType": "X"
           }
         }
       },
@@ -91,14 +98,25 @@
       "DutiesAndTaxes": [
         {
           "TaxType": "1TL",
-          "PayableTaxAmount": 37500.13
+          "PayableTaxAmount": 37500.13,
+          "TaxBase": {
+              "Amount": 12500.043,
+              "TaxRate": 3,
+              "TaxRateMeasurementUnit": "NOK"
+            }
         },
         {
           "TaxType": "2MV",
-          "PayableTaxAmount": 5000.00
+          "PayableTaxAmount": 5000.00,
+          "TaxBase": {
+              "Amount": 2500.00,
+              "TaxRate": 2,
+              "TaxRateMeasurementUnit": "NOK"
+            }
         }
       ],
 
+      "NationalPreferenceCode": "J",
       "AdditionalInformation": [
         {
           "Code": "NUND",
