@@ -102,7 +102,7 @@
           "TaxBase": {
               "Amount": 12500.043,
               "TaxRate": 3,
-              "TaxRateMeasurementUnit": "NOK"
+              "TaxRateMeasurementUnit": "K"
             }
         },
         {
@@ -111,7 +111,7 @@
           "TaxBase": {
               "Amount": 2500.00,
               "TaxRate": 2,
-              "TaxRateMeasurementUnit": "NOK"
+              "TaxRateMeasurementUnit": "K"
             }
         }
       ],
