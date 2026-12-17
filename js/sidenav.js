@@ -27,7 +27,7 @@
     function preferredState() {
         var state = storedState();
         if (state === 'open' || state === 'closed') return state;
-        return mobileQuery.matches ? 'closed' : 'open';
+        return 'closed';
     }
 
     function applyState(state) {

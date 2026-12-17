@@ -60,7 +60,7 @@
           "href": "api/mo/sentrale-dataelementer.html"
         },
         {
-          "label": { "no": "Utfyllingsprosedyrer", "en": "Completion procedures" },
+          "label": { "no": "Transportmåter", "en": "Transport methods" },
           "children": [
             {
               "label": { "no": "Vei/ferge", "en": "Road/ferry" },
