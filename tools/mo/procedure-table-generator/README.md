@@ -36,6 +36,10 @@ node generate-table.js --lang en --variants 1,4 --groups exportFromEU > out.html
 Valid group keys: `importProcedure`, `previousDocuments`, `exportFromEU`,
 `validationMessages`. Currently available languages: `nb`, `en`.
 
+Generated kodeverk links are relative to the pages under `api/mo/innforsel`,
+so they use `../../kodeverk/mo-kodeverk...`. The generator emits an HTML
+fragment to stdout; it does not create or move the destination pages itself.
+
 ## Why variants aren't split by language
 
 A variant (e.g. "Variant 3") is a business rule — which procedures and
