@@ -329,6 +329,11 @@
                   }
                 },
 
+                "NationalNatureOfTransaction": {
+                  "type": "integer",
+                  "description": "A code indicating the nature of the transaction. [Closest EUCDM: 99 05 000 000] [SAD: 24]"
+                },
+
                 "Consignment": {
                   "type": "object",
                   "description": "Consignment details.",
@@ -360,6 +365,17 @@
                         { "const": 0, "description":"Is not container" },
                         { "const": 1, "description":"Is container" }
                       ]
+                    },
+
+                    "Packaging": {
+                      "type": "object",
+                      "description": "Information about packaging. [EUCDM: 18 06 000 000]",
+                      "properties": {
+                        "NumberOfPackages": {
+                          "type": "integer",
+                          "description": "The sum of number of packages across all goods items. [EUCDM: 18 06 004 000] [SAD: 6]"
+                        }
+                      }
                     },
 
                     "CustomsOfficeHandlingDeclaration": {
@@ -421,6 +437,18 @@
                         "PassiveBorderTransportMeans": {
                           "$ref": "#/$defs/BorderTransportMeans",
                           "description": "Passive means of transport at the border. [EUCDM: 19 09]"
+                        }
+                      }
+                    },
+
+                    "Warehouse": {
+                      "type": "object",
+                      "description": "Warehouse information for the declaration",
+                      "properties": {
+                        "NationalType": {
+                          "type": "string",
+                          "pattern": "^[A-Z0-9]{1,2}$",
+                          "description": "The type of warehouse in which the goodsitems are stored. [Closest EUCDM: 12 11 002 000] [SAD: 30]"
                         }
                       }
                     }
@@ -523,9 +551,36 @@
                   "PayableTaxAmount": {
                     "type": "number",
                     "description": "Calculated tax amount. [EUCDM: 14 03 042 000] [SAD 47]"
+                  },
+
+                  "TaxBase": {
+                    "type": "object",
+                    "description": "Tax base. [EUCDM: 14 03 040 000]",
+                    "properties": {
+                      "Amount": {
+                        "type": "number",
+                        "description": "Tax base amount. [EUCDM: 14 03 040 014] [SAD 47]"
+                      },
+                      "TaxRate": {
+                        "type": "number",
+                        "description": "The rate for the duty or tax applicable. [EUCDM: 14 03 040 041] [SAD 47]"
+                      },
+                      "TaxRateMeasurementUnit": {
+                        "type": "string",
+                        "maxLength": 1,
+                        "pattern": "^[A-Z]$",
+                        "description": "The tax rate's measurement unit. [Closest EUCDM: 14 03 040 005]"
+                      }
+                    }
                   }
                 }
               }
+            },
+
+            "NationalPreferenceCode": {
+              "type": "string",
+              "description": "Norwegian preference code indicating the tariff preference or trade agreement claimed for the goods. [Closest EUCDM: 14 11 001 000] [SAD: 36]",
+              "pattern": "^[A-Z]$"
             },
 
             "AdditionalInformation": {
